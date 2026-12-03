@@ -1,11 +1,7 @@
 {
- "latest_picks": "2026-12-03",
+ "latest_picks": "2026-12-04",
  "latest_results": "2026-12-03",
  "days": {
-  "2026-11-20": [
-   "picks",
-   "research"
-  ],
   "2026-11-21": [
    "picks",
    "research",
@@ -68,6 +64,10 @@
    "picks",
    "research",
    "results"
+  ],
+  "2026-12-04": [
+   "picks",
+   "research"
   ]
  },
  "encrypted": true,
