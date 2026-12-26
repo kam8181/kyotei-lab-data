@@ -1,6 +1,6 @@
 {
  "latest_picks": "2026-12-26",
- "latest_results": "2026-12-24",
+ "latest_results": "2026-12-26",
  "days": {
   "2026-12-13": [
    "picks",
@@ -68,7 +68,8 @@
   ],
   "2026-12-26": [
    "picks",
-   "research"
+   "research",
+   "results"
   ]
  },
  "encrypted": true,
